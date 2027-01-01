@@ -1,4 +1,4 @@
-# PageLoom
+# Quick PDF Converter
 
 > Complete suite of 29 free, zero-upload, browser-based PDF tools covering Organize, Optimize, Convert to PDF, Convert from PDF, Edit, and PDF Intelligence.
 
@@ -48,5 +48,5 @@
 ## Blog & Trust
 - [Blog & Guides](https://pageloom.io/blog.html)
 - [Privacy Policy](https://pageloom.io/privacy.html)
-- [About PageLoom](https://pageloom.io/about.html)
+- [About Quick PDF Converter](https://pageloom.io/about.html)
 - [Contact](https://pageloom.io/contact.html) (`pageloom27@gmail.com`)

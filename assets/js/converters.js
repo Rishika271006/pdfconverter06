@@ -1,5 +1,5 @@
 /**
- * PageLoom Universal Document & PDF Converters Engine
+ * Quick PDF Converter Universal Document & PDF Converters Engine
  * Powers all 9 additional converters alongside JPG/PNG/WebP to PDF:
  *   - Convert TO PDF:   word-to-pdf, powerpoint-to-pdf, excel-to-pdf, html-to-pdf
  *   - Convert FROM PDF: pdf-to-jpg, pdf-to-word, pdf-to-powerpoint, pdf-to-excel
@@ -404,9 +404,9 @@
     startObj(3); pushS('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>'); endObj();
     startObj(4); pushS('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>'); endObj();
     startObj(5); pushS('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>'); endObj();
-    const title = pdfSafeText(options.title || 'PageLoom Document');
-    const author = pdfSafeText(options.author || 'PageLoom');
-    startObj(6); pushS(`<< /Title (${title}) /Author (${author}) /Creator (PageLoom) /Producer (PageLoom Vector PDF Engine) >>`); endObj();
+    const title = pdfSafeText(options.title || 'Quick PDF Converter Document');
+    const author = pdfSafeText(options.author || 'Quick PDF Converter');
+    startObj(6); pushS(`<< /Title (${title}) /Author (${author}) /Creator (Quick PDF Converter) /Producer (Quick PDF Converter Vector PDF Engine) >>`); endObj();
 
     pages.forEach((ops, i) => {
       const cId = 7 + i * 2;
@@ -436,7 +436,7 @@
   function buildPdfA(pageImages, options = {}) {
     const part = options.pdfaVersion === '1b' ? '1' : '2';
     const title = escapeXml(options.title || 'Archived Document');
-    const author = escapeXml(options.author || 'PageLoom');
+    const author = escapeXml(options.author || 'Quick PDF Converter');
     const isoDate = new Date().toISOString();
 
     const xmp = `<?xpacket begin="" id="W5M0MpCehiHzreSzNTczkc9d"?>
@@ -453,10 +453,10 @@
     <rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/">
       <xmp:CreateDate>${isoDate}</xmp:CreateDate>
       <xmp:ModifyDate>${isoDate}</xmp:ModifyDate>
-      <xmp:CreatorTool>PageLoom PDF/A Converter</xmp:CreatorTool>
+      <xmp:CreatorTool>Quick PDF Converter PDF/A Converter</xmp:CreatorTool>
     </rdf:Description>
     <rdf:Description rdf:about="" xmlns:pdf="http://ns.adobe.com/pdf/1.3/">
-      <pdf:Producer>PageLoom Archival Engine</pdf:Producer>
+      <pdf:Producer>Quick PDF Converter Archival Engine</pdf:Producer>
     </rdf:Description>
   </rdf:RDF>
 </x:xmpmeta>
@@ -498,7 +498,7 @@
     endObj();
 
     startObj(5);
-    pushS(`<< /Title (${pdfSafeText(options.title || 'Archived Document')}) /Author (${pdfSafeText(options.author || 'PageLoom')}) /Creator (PageLoom PDF/A Converter) /Producer (PageLoom Archival Engine) >>`);
+    pushS(`<< /Title (${pdfSafeText(options.title || 'Archived Document')}) /Author (${pdfSafeText(options.author || 'Quick PDF Converter')}) /Creator (Quick PDF Converter PDF/A Converter) /Producer (Quick PDF Converter Archival Engine) >>`);
     endObj();
 
     pageImages.forEach((im, i) => {
@@ -578,7 +578,7 @@
         data: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <dc:title>${escapeXml(title || 'Converted Document')}</dc:title>
-  <dc:creator>PageLoom</dc:creator>
+  <dc:creator>Quick PDF Converter</dc:creator>
 </cp:coreProperties>`
       },
       {
@@ -750,7 +750,7 @@
     entries.push({
       name: 'ppt/theme/theme1.xml',
       data: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<a:theme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="PageLoom"><a:themeElements><a:clrScheme name="PageLoom"><a:dk1><a:srgbClr val="14241E"/></a:dk1><a:lt1><a:srgbClr val="FFFFFF"/></a:lt1><a:dk2><a:srgbClr val="1B5E4B"/></a:dk2><a:lt2><a:srgbClr val="FAF8F4"/></a:lt2><a:accent1><a:srgbClr val="1B5E4B"/></a:accent1><a:accent2><a:srgbClr val="C86D3B"/></a:accent2><a:accent3><a:srgbClr val="2D5EA8"/></a:accent3><a:accent4><a:srgbClr val="1F7249"/></a:accent4><a:accent5><a:srgbClr val="6A63B5"/></a:accent5><a:accent6><a:srgbClr val="B8741F"/></a:accent6><a:hlink><a:srgbClr val="1B5E4B"/></a:hlink><a:folHlink><a:srgbClr val="65766E"/></a:folHlink></a:clrScheme><a:fontScheme name="PageLoom"><a:majorFont><a:latin typeface="Calibri"/></a:majorFont><a:minorFont><a:latin typeface="Calibri"/></a:minorFont></a:fontScheme><a:fmtScheme name="PageLoom"><a:fillStyleLst><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:fillStyleLst><a:lnStyleLst><a:ln w="9525"><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln><a:ln w="9525"><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln><a:ln w="9525"><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln></a:lnStyleLst><a:effectStyleLst><a:effectStyle><a:effectLst/></a:effectStyle><a:effectStyle><a:effectLst/></a:effectStyle><a:effectStyle><a:effectLst/></a:effectStyle></a:effectStyleLst><a:bgFillStyleLst><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:bgFillStyleLst></a:fmtScheme></a:themeElements></a:theme>`
+<a:theme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="Quick PDF Converter"><a:themeElements><a:clrScheme name="Quick PDF Converter"><a:dk1><a:srgbClr val="14241E"/></a:dk1><a:lt1><a:srgbClr val="FFFFFF"/></a:lt1><a:dk2><a:srgbClr val="1B5E4B"/></a:dk2><a:lt2><a:srgbClr val="FAF8F4"/></a:lt2><a:accent1><a:srgbClr val="1B5E4B"/></a:accent1><a:accent2><a:srgbClr val="C86D3B"/></a:accent2><a:accent3><a:srgbClr val="2D5EA8"/></a:accent3><a:accent4><a:srgbClr val="1F7249"/></a:accent4><a:accent5><a:srgbClr val="6A63B5"/></a:accent5><a:accent6><a:srgbClr val="B8741F"/></a:accent6><a:hlink><a:srgbClr val="1B5E4B"/></a:hlink><a:folHlink><a:srgbClr val="65766E"/></a:folHlink></a:clrScheme><a:fontScheme name="Quick PDF Converter"><a:majorFont><a:latin typeface="Calibri"/></a:majorFont><a:minorFont><a:latin typeface="Calibri"/></a:minorFont></a:fontScheme><a:fmtScheme name="Quick PDF Converter"><a:fillStyleLst><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:fillStyleLst><a:lnStyleLst><a:ln w="9525"><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln><a:ln w="9525"><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln><a:ln w="9525"><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln></a:lnStyleLst><a:effectStyleLst><a:effectStyle><a:effectLst/></a:effectStyle><a:effectStyle><a:effectLst/></a:effectStyle><a:effectStyle><a:effectLst/></a:effectStyle></a:effectStyleLst><a:bgFillStyleLst><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:bgFillStyleLst></a:fmtScheme></a:themeElements></a:theme>`
     });
 
     entries.push({
@@ -1726,7 +1726,7 @@
       const scale = dpi / 72;
       const pdfaVersion = document.getElementById('versionSelect').value;
       const title = document.getElementById('titleInput').value || baseName;
-      const author = document.getElementById('authorInput').value || 'PageLoom';
+      const author = document.getElementById('authorInput').value || 'Quick PDF Converter';
       const imgs = [];
 
       for (let p = 1; p <= pdfDoc.numPages; p++) {

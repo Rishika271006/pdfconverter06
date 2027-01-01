@@ -1,5 +1,5 @@
 /**
- * PageLoom Complete PDF Tools Engine
+ * Quick PDF Converter Complete PDF Tools Engine
  * Powers 18 tools across Organize, Optimize, Edit & Intelligence:
  *   Organize:     merge-pdf, split-pdf, remove-pages, extract-pages, organize-pdf, scan-to-pdf
  *   Optimize:     compress-pdf, repair-pdf, ocr-pdf

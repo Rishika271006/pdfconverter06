@@ -1,5 +1,5 @@
 /**
- * PageLoom Interactive Converter Controller
+ * Quick PDF Converter Interactive Converter Controller
  * Handles theme toggle, mobile nav, drag-and-drop, clipboard paste,
  * live page-frame previews, reordering, rotation, sorting, and PDF/ZIP export.
  */
@@ -619,7 +619,7 @@
       bgColor: state.bgColor,
       pageNumbers: state.merge && state.pageNumbers,
       title: state.docTitle || sanitizeFilename(state.filename, defaultBaseName),
-      author: state.docAuthor || 'PageLoom'
+      author: state.docAuthor || 'Quick PDF Converter'
     };
 
     try {

@@ -1,5 +1,5 @@
 /**
- * PageLoom Shared Blog Store
+ * Quick PDF Converter Shared Blog Store
  * Single source of truth for blog.html, blog/post.html, and admin.html.
  * Persists changes in localStorage and lets admins export a fresh copy
  * of this file to deploy static changes globally.
@@ -21,7 +21,7 @@
       categoryLabel: 'Privacy & Security',
       date: '2026-12-30',
       readTime: '5 min read',
-      author: 'PageLoom Editorial Team',
+      author: 'Quick PDF Converter Editorial Team',
       status: 'published',
       featured: true,
       coverStyle: 'photo',
@@ -29,7 +29,7 @@
       coverDisplay: 'Zero Uploads',
       excerpt: 'Stop sending IDs, passports, and tax receipts to unknown cloud servers. Learn how client-side PDF conversion works, how to verify zero uploads yourself, and how to keep original JPEG sharpness intact.',
       content: `<h2>Quick Answer</h2>
-<p>To convert JPG images into a PDF without uploading them, use a <strong>client-side browser converter</strong> like <a href="../index.html">PageLoom</a>. Your photos stay inside your device's RAM, standard JPEGs are embedded losslessly using PDF <code>/DCTDecode</code>, and the final document downloads straight from your browser.</p>
+<p>To convert JPG images into a PDF without uploading them, use a <strong>client-side browser converter</strong> like <a href="../index.html">Quick PDF Converter</a>. Your photos stay inside your device's RAM, standard JPEGs are embedded losslessly using PDF <code>/DCTDecode</code>, and the final document downloads straight from your browser.</p>
 
 <h2>1. Why uploading photos to free converters is risky</h2>
 <p>Most people convert images to PDF for their <strong>most sensitive paperwork</strong>: passport scans, driver's licenses, bank statements, medical bills, signed leases, and tax receipts. Traditional free converters send those files to a remote server for processing.</p>
@@ -54,7 +54,7 @@
       categoryLabel: 'PDF/A & Archiving',
       date: '2026-12-28',
       readTime: '4 min read',
-      author: 'PageLoom Editorial Team',
+      author: 'Quick PDF Converter Editorial Team',
       status: 'published',
       featured: false,
       coverStyle: 'forest',
@@ -82,7 +82,7 @@
       categoryLabel: 'Formatting & Sizes',
       date: '2026-12-22',
       readTime: '4 min read',
-      author: 'PageLoom Editorial Team',
+      author: 'Quick PDF Converter Editorial Team',
       status: 'published',
       featured: false,
       coverStyle: 'terracotta',
@@ -107,7 +107,7 @@
       categoryLabel: 'Word & Excel',
       date: '2026-12-18',
       readTime: '5 min read',
-      author: 'PageLoom Editorial Team',
+      author: 'Quick PDF Converter Editorial Team',
       status: 'published',
       featured: false,
       coverStyle: 'slate',
@@ -188,7 +188,7 @@
 
   function generateStoreSource(posts) {
     const json = JSON.stringify(posts, null, 2);
-    return `/**\n * PageLoom Shared Blog Store (Exported ${new Date().toISOString().slice(0, 10)})\n */\n(function (global) {\n  'use strict';\n  const STORAGE_KEY = '${STORAGE_KEY}';\n  const AUTH_KEY = '${AUTH_KEY}';\n  const SESSION_KEY = '${SESSION_KEY}';\n  const DEFAULT_POSTS = ${json};\n  const CATEGORY_MAP = ${JSON.stringify(CATEGORY_MAP, null, 2)};\n  function getPosts() { try { const r = localStorage.getItem(STORAGE_KEY); if (r) { const p = JSON.parse(r); if (Array.isArray(p)) return p; } } catch (_) {} return DEFAULT_POSTS.map((p) => ({ ...p })); }\n  function savePosts(p) { localStorage.setItem(STORAGE_KEY, JSON.stringify(p)); }\n  function resetPosts() { localStorage.removeItem(STORAGE_KEY); return DEFAULT_POSTS.map((p) => ({ ...p })); }\n  function getPostBySlug(s) { return getPosts().find((p) => p.slug === s) || null; }\n  function getPostUrl(post, sub) { return (sub ? '' : 'blog/') + 'post.html?slug=' + encodeURIComponent(post.slug); }\n  function formatDisplayDate(iso) { if (!iso) return ''; const d = new Date(iso + 'T12:00:00'); return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }\n  function slugify(s) { return String(s || '').toLowerCase().trim().replace(/[^a-z0-9\\s-]/g, '').replace(/\\s+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '') || 'untitled-post'; }\n  global.PageLoomBlog = { STORAGE_KEY, AUTH_KEY, SESSION_KEY, CATEGORY_MAP, DEFAULT_POSTS, getPosts, savePosts, resetPosts, getPostBySlug, getPostUrl, formatDisplayDate, slugify, generateStoreSource: ${generateStoreSource.toString()} };\n})(window);\n`;
+    return `/**\n * Quick PDF Converter Shared Blog Store (Exported ${new Date().toISOString().slice(0, 10)})\n */\n(function (global) {\n  'use strict';\n  const STORAGE_KEY = '${STORAGE_KEY}';\n  const AUTH_KEY = '${AUTH_KEY}';\n  const SESSION_KEY = '${SESSION_KEY}';\n  const DEFAULT_POSTS = ${json};\n  const CATEGORY_MAP = ${JSON.stringify(CATEGORY_MAP, null, 2)};\n  function getPosts() { try { const r = localStorage.getItem(STORAGE_KEY); if (r) { const p = JSON.parse(r); if (Array.isArray(p)) return p; } } catch (_) {} return DEFAULT_POSTS.map((p) => ({ ...p })); }\n  function savePosts(p) { localStorage.setItem(STORAGE_KEY, JSON.stringify(p)); }\n  function resetPosts() { localStorage.removeItem(STORAGE_KEY); return DEFAULT_POSTS.map((p) => ({ ...p })); }\n  function getPostBySlug(s) { return getPosts().find((p) => p.slug === s) || null; }\n  function getPostUrl(post, sub) { return (sub ? '' : 'blog/') + 'post.html?slug=' + encodeURIComponent(post.slug); }\n  function formatDisplayDate(iso) { if (!iso) return ''; const d = new Date(iso + 'T12:00:00'); return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }\n  function slugify(s) { return String(s || '').toLowerCase().trim().replace(/[^a-z0-9\\s-]/g, '').replace(/\\s+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '') || 'untitled-post'; }\n  global.PageLoomBlog = { STORAGE_KEY, AUTH_KEY, SESSION_KEY, CATEGORY_MAP, DEFAULT_POSTS, getPosts, savePosts, resetPosts, getPostBySlug, getPostUrl, formatDisplayDate, slugify, generateStoreSource: ${generateStoreSource.toString()} };\n})(window);\n`;
   }
 
   global.PageLoomBlog = {

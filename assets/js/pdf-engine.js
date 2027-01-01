@@ -1,5 +1,5 @@
 /**
- * PageLoom PDF & ZIP Engine
+ * Quick PDF Converter PDF & ZIP Engine
  * 100% client-side, zero external dependencies.
  *
  * - Embeds standard unrotated JPEGs (with EXIF orientation = 1) directly via /DCTDecode (lossless).
@@ -438,11 +438,11 @@
 
     // 4: Info Metadata
     const title = escapePdfString(options.title || 'Converted Images');
-    const author = escapePdfString(options.author || 'PageLoom');
+    const author = escapePdfString(options.author || 'Quick PDF Converter');
     const pdfDate = formatPdfDate(new Date());
     startObj(4);
     pushStr(
-      `<< /Title (${title}) /Author (${author}) /Creator (PageLoom JPG to PDF Converter) /Producer (PageLoom Client-Side PDF Engine) /CreationDate (${pdfDate}) /ModDate (${pdfDate}) >>`
+      `<< /Title (${title}) /Author (${author}) /Creator (Quick PDF Converter JPG to PDF Converter) /Producer (Quick PDF Converter Client-Side PDF Engine) /CreationDate (${pdfDate}) /ModDate (${pdfDate}) >>`
     );
     endObj();
 

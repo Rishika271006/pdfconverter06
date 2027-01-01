@@ -1,4 +1,4 @@
-# PageLoom — SEO, AEO & GEO Keyword Strategy Map
+# Quick PDF Converter — SEO, AEO & GEO Keyword Strategy Map
 
 Use this map when publishing new blog articles, tracking rankings in Google Search Console, writing YouTube/social descriptions, or optimizing anchor text.
 

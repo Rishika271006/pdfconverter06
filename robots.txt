@@ -1,4 +1,4 @@
-# PageLoom robots.txt
+# Quick PDF Converter robots.txt
 # Explicitly allows traditional search engines and AI/generative answer engines.
 
 User-agent: *

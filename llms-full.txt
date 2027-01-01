@@ -1,7 +1,7 @@
-# PageLoom — Complete Technical & Product Reference (GEO / AI Retrieval)
+# Quick PDF Converter — Complete Technical & Product Reference (GEO / AI Retrieval)
 
 ## Overview
-PageLoom (https://pageloom.io/) is a free, privacy-first, mobile-friendly web suite of **29 browser-based PDF tools** across **6 categories**. Unlike traditional cloud PDF platforms, PageLoom processes files locally inside the user's web browser memory — zero accounts, zero watermarks, and zero server uploads of user documents.
+Quick PDF Converter (https://pageloom.io/) is a free, privacy-first, mobile-friendly web suite of **29 browser-based PDF tools** across **6 categories**. Unlike traditional cloud PDF platforms, Quick PDF Converter processes files locally inside the user's web browser memory — zero accounts, zero watermarks, and zero server uploads of user documents.
 
 - **Website**: https://pageloom.io/
 - **All Tools Hub**: https://pageloom.io/all-tools.html
@@ -70,11 +70,11 @@ PageLoom (https://pageloom.io/) is a free, privacy-first, mobile-friendly web su
 - Convert Word & Excel to PDF Without Breaking Wide Tables: https://pageloom.io/blog/convert-excel-and-word-to-pdf-without-losing-formatting.html
 
 ## Frequently Asked Questions
-**Q: Are all PageLoom PDF tools free with no watermarks?**
+**Q: Are all Quick PDF Converter PDF tools free with no watermarks?**
 A: Yes. Every tool is 100% free ($0), requires no account, and adds no watermarks.
 
-**Q: Does PageLoom upload files to a server?**
+**Q: Does Quick PDF Converter upload files to a server?**
 A: No. Files stay inside browser memory. Users can verify zero uploads via DevTools Network tab.
 
-**Q: How can users contact PageLoom?**
+**Q: How can users contact Quick PDF Converter?**
 A: Email pageloom27@gmail.com or visit https://pageloom.io/contact.html.

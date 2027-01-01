@@ -1,5 +1,5 @@
 /**
- * PageLoom Blog Admin Controller
+ * Quick PDF Converter Blog Admin Controller
  * Create, edit, change, publish/unpublish, feature, duplicate, delete,
  * backup/restore JSON, and export a deployable blog-store.js file.
  */
@@ -195,7 +195,7 @@
       edFeatured.checked = !!post.featured;
       edDate.value = post.date || new Date().toISOString().slice(0, 10);
       edReadTime.value = post.readTime || '4 min read';
-      edAuthor.value = post.author || 'PageLoom Editorial Team';
+      edAuthor.value = post.author || 'Quick PDF Converter Editorial Team';
       edCoverStyle.value = post.coverStyle || 'emerald';
       edCoverLabel.value = post.coverLabel || 'Guide';
       edCoverDisplay.value = post.coverDisplay || '';
@@ -212,7 +212,7 @@
       edFeatured.checked = false;
       edDate.value = new Date().toISOString().slice(0, 10);
       edReadTime.value = '4 min read';
-      edAuthor.value = 'PageLoom Editorial Team';
+      edAuthor.value = 'Quick PDF Converter Editorial Team';
       edCoverStyle.value = 'emerald';
       edCoverLabel.value = 'PDF Guide';
       edCoverDisplay.value = '';
@@ -299,7 +299,7 @@
       categoryLabel: Store.CATEGORY_MAP[cat] || cat,
       date: edDate.value || new Date().toISOString().slice(0, 10),
       readTime: edReadTime.value.trim() || '4 min read',
-      author: edAuthor.value.trim() || 'PageLoom Editorial Team',
+      author: edAuthor.value.trim() || 'Quick PDF Converter Editorial Team',
       status: edStatus.value,
       featured: edFeatured.checked,
       coverStyle: edCoverStyle.value,
@@ -409,7 +409,7 @@
   });
 
   document.getElementById('resetDefaultsBtn')?.addEventListener('click', () => {
-    if (confirm('Restore the 4 default PageLoom blog posts? Any unsaved local edits will be replaced.')) {
+    if (confirm('Restore the 4 default Quick PDF Converter blog posts? Any unsaved local edits will be replaced.')) {
       posts = Store.resetPosts();
       renderStats();
       renderTable();
