@@ -1,0 +1,35 @@
+# PageLoom robots.txt
+# Explicitly allows traditional search engines and AI/generative answer engines.
+
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://pageloom.io/sitemap.xml

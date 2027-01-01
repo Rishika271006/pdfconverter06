@@ -1,0 +1,52 @@
+# PageLoom
+
+> Complete suite of 29 free, zero-upload, browser-based PDF tools covering Organize, Optimize, Convert to PDF, Convert from PDF, Edit, and PDF Intelligence.
+
+- [All PDF Tools Hub](https://pageloom.io/all-tools.html)
+
+## Organize PDF
+- [Merge PDF](https://pageloom.io/merge-pdf.html)
+- [Split PDF](https://pageloom.io/split-pdf.html)
+- [Remove pages](https://pageloom.io/remove-pages.html)
+- [Extract pages](https://pageloom.io/extract-pages.html)
+- [Organize PDF](https://pageloom.io/organize-pdf.html)
+- [Scan to PDF](https://pageloom.io/scan-to-pdf.html)
+
+## Optimize PDF
+- [Compress PDF](https://pageloom.io/compress-pdf.html)
+- [Repair PDF](https://pageloom.io/repair-pdf.html)
+- [OCR PDF](https://pageloom.io/ocr-pdf.html)
+
+## Convert to PDF
+- [JPG to PDF](https://pageloom.io/)
+- [Word to PDF](https://pageloom.io/word-to-pdf.html)
+- [PowerPoint to PDF](https://pageloom.io/powerpoint-to-pdf.html)
+- [Excel to PDF](https://pageloom.io/excel-to-pdf.html)
+- [HTML to PDF](https://pageloom.io/html-to-pdf.html)
+- [PNG to PDF](https://pageloom.io/png-to-pdf.html)
+- [WebP to PDF](https://pageloom.io/webp-to-pdf.html)
+
+## Convert from PDF
+- [PDF to JPG](https://pageloom.io/pdf-to-jpg.html)
+- [PDF to Word](https://pageloom.io/pdf-to-word.html)
+- [PDF to PowerPoint](https://pageloom.io/pdf-to-powerpoint.html)
+- [PDF to Excel](https://pageloom.io/pdf-to-excel.html)
+
+## Edit PDF
+- [Rotate PDF](https://pageloom.io/rotate-pdf.html)
+- [Add page numbers](https://pageloom.io/add-page-numbers.html)
+- [Add watermark](https://pageloom.io/add-watermark.html)
+- [Crop PDF](https://pageloom.io/crop-pdf.html)
+- [Edit PDF](https://pageloom.io/edit-pdf.html)
+- [PDF Forms](https://pageloom.io/pdf-forms.html)
+
+## PDF Intelligence
+- [AI Summarizer](https://pageloom.io/ai-summarizer.html)
+- [Translate PDF](https://pageloom.io/translate-pdf.html)
+- [PDF to Markdown](https://pageloom.io/pdf-to-markdown.html)
+
+## Blog & Trust
+- [Blog & Guides](https://pageloom.io/blog.html)
+- [Privacy Policy](https://pageloom.io/privacy.html)
+- [About PageLoom](https://pageloom.io/about.html)
+- [Contact](https://pageloom.io/contact.html) (`pageloom27@gmail.com`)

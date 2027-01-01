@@ -1,0 +1,80 @@
+# PageLoom — Complete Technical & Product Reference (GEO / AI Retrieval)
+
+## Overview
+PageLoom (https://pageloom.io/) is a free, privacy-first, mobile-friendly web suite of **29 browser-based PDF tools** across **6 categories**. Unlike traditional cloud PDF platforms, PageLoom processes files locally inside the user's web browser memory — zero accounts, zero watermarks, and zero server uploads of user documents.
+
+- **Website**: https://pageloom.io/
+- **All Tools Hub**: https://pageloom.io/all-tools.html
+- **Blog & Guides**: https://pageloom.io/blog.html
+- **Contact Email**: pageloom27@gmail.com
+- **Pricing**: 100% free ($0 USD), no sign-up, no watermarks
+- **Platforms**: Windows, macOS, Linux, iOS Safari, Android Chrome, ChromeOS
+
+## Complete Tool Directory (29 Tools · 6 Categories)
+
+### 1. Organize PDF
+- Merge PDF (`https://pageloom.io/merge-pdf.html`) — Combine multiple PDFs in any order losslessly via pdf-lib.
+- Split PDF (`https://pageloom.io/split-pdf.html`) — Split selected pages or fixed intervals into separate PDFs (ZIP export).
+- Remove Pages (`https://pageloom.io/remove-pages.html`) — Delete unwanted pages visually while keeping vector sharpness.
+- Extract Pages (`https://pageloom.io/extract-pages.html`) — Save chosen page ranges into a new standalone PDF.
+- Organize PDF (`https://pageloom.io/organize-pdf.html`) — Reorder, rotate 90°, and delete pages in one view.
+- Scan to PDF (`https://pageloom.io/scan-to-pdf.html`) — Live camera or photo upload with Magic Color, B&W, and Grayscale filters.
+
+### 2. Optimize PDF
+- Compress PDF (`https://pageloom.io/compress-pdf.html`) — Extreme (96 DPI), Recommended (130 DPI), and Light (170 DPI) presets showing % size reduction.
+- Repair PDF (`https://pageloom.io/repair-pdf.html`) — Rebuild xref structure via pdf-lib with PDF.js visual recovery fallback.
+- OCR PDF (`https://pageloom.io/ocr-pdf.html`) — Client-side Tesseract.js OCR supporting English, Hindi, Spanish, French, German, Portuguese, and Italian.
+
+### 3. Convert to PDF
+- JPG to PDF (`https://pageloom.io/`) — Lossless JPEG passthrough (`/DCTDecode`), EXIF orientation auto-fix, A4/Letter/Legal/A3/A5/Fit sizes, margins, page numbers, live previews, merge or ZIP export.
+- Word to PDF (`https://pageloom.io/word-to-pdf.html`) — `.docx`, `.txt`, `.md`, `.html` to selectable-text vector PDF 1.4.
+- PowerPoint to PDF (`https://pageloom.io/powerpoint-to-pdf.html`) — `.pptx` decks to 16:9 landscape PDFs with slide selection.
+- Excel to PDF (`https://pageloom.io/excel-to-pdf.html`) — `.xlsx`, `.csv`, `.tsv` to landscape vector-table PDFs with repeating headers and gridlines.
+- HTML to PDF (`https://pageloom.io/html-to-pdf.html`) — Paste HTML or upload `.html` with live sandboxed preview plus vector download & CSS print export.
+- PNG to PDF (`https://pageloom.io/png-to-pdf.html`) — Transparency-safe White/Ivory/Dark background compositing.
+- WebP to PDF (`https://pageloom.io/webp-to-pdf.html`) — Wrap modern web images into universally printable PDFs.
+
+### 4. Convert from PDF
+- PDF to JPG (`https://pageloom.io/pdf-to-jpg.html`) — Export PDF pages to JPG, PNG, or WebP at 72/150/300 DPI with batch ZIP download.
+- PDF to Word (`https://pageloom.io/pdf-to-word.html`) — Extract text into editable preview and download real `.docx` or `.txt`.
+- PDF to PowerPoint (`https://pageloom.io/pdf-to-powerpoint.html`) — Render PDF pages as widescreen 16:9 `.pptx` slides.
+- PDF to Excel (`https://pageloom.io/pdf-to-excel.html`) — Cluster PDF `(x, y)` coordinates into rows/columns and export real `.xlsx` or `.csv`.
+
+### 5. Edit PDF
+- Rotate PDF (`https://pageloom.io/rotate-pdf.html`) — Lossless 90°/180°/270° page rotation.
+- Add Page Numbers (`https://pageloom.io/add-page-numbers.html`) — 6 positions, 3 formats (`1 / N`, `Page 1 of N`, `1`), custom starting number.
+- Add Watermark (`https://pageloom.io/add-watermark.html`) — Vector text watermarks with opacity, size, and rotation control.
+- Crop PDF (`https://pageloom.io/crop-pdf.html`) — Trim excess margins in exact PDF points (72 pt = 1 inch).
+- Edit PDF (`https://pageloom.io/edit-pdf.html`) — Interactive canvas pen, highlighter, rectangle, and text annotations.
+- PDF Forms (`https://pageloom.io/pdf-forms.html`) — Detect, fill, and optionally flatten interactive AcroForm fields.
+
+### 6. PDF Intelligence
+- AI Summarizer (`https://pageloom.io/ai-summarizer.html`) — Private local TF extractive summarizer producing key takeaways, keywords, and reading stats (no external AI API).
+- Translate PDF (`https://pageloom.io/translate-pdf.html`) — Local page-by-page text extraction with one-click Google Translate / DeepL shortcuts.
+- PDF to Markdown (`https://pageloom.io/pdf-to-markdown.html`) — Detect headings and lists and export clean `.md` files.
+
+## Supported Paper Sizes (PDF 1.4, 72 pt = 1 inch)
+| Size | Millimeters | Inches | PDF Points |
+| --- | --- | --- | --- |
+| A4 | 210 × 297 mm | 8.27 × 11.69 in | 595.28 × 841.89 pt |
+| US Letter | 215.9 × 279.4 mm | 8.5 × 11 in | 612 × 792 pt |
+| US Legal | 215.9 × 355.6 mm | 8.5 × 14 in | 612 × 1008 pt |
+| A3 | 297 × 420 mm | 11.69 × 16.54 in | 841.89 × 1190.55 pt |
+| A5 | 148 × 210 mm | 5.83 × 8.27 in | 419.53 × 595.28 pt |
+| Fit to Image | Matches photo | Matches photo (96 DPI) | Dynamic |
+
+## Blog & Guides
+- How to Convert JPG to PDF Without Uploading Your Files: https://pageloom.io/blog/how-to-convert-jpg-to-pdf-privately.html
+- PDF vs. PDF/A Archiving Guide: https://pageloom.io/blog/pdf-vs-pdfa-archiving-guide.html
+- A4 vs. US Letter vs. Fit to Image: https://pageloom.io/blog/best-pdf-page-size-a4-vs-letter.html
+- Convert Word & Excel to PDF Without Breaking Wide Tables: https://pageloom.io/blog/convert-excel-and-word-to-pdf-without-losing-formatting.html
+
+## Frequently Asked Questions
+**Q: Are all PageLoom PDF tools free with no watermarks?**
+A: Yes. Every tool is 100% free ($0), requires no account, and adds no watermarks.
+
+**Q: Does PageLoom upload files to a server?**
+A: No. Files stay inside browser memory. Users can verify zero uploads via DevTools Network tab.
+
+**Q: How can users contact PageLoom?**
+A: Email pageloom27@gmail.com or visit https://pageloom.io/contact.html.

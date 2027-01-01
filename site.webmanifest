@@ -1,0 +1,19 @@
+{
+  "name": "PageLoom — Private JPG to PDF Converter",
+  "short_name": "PageLoom",
+  "description": "Convert JPG, PNG, and WebP images to PDF privately in your browser. Zero uploads, lossless quality, free and offline-ready.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#1B5E4B",
+  "lang": "en",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
